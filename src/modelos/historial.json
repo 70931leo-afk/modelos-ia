@@ -1,0 +1,357 @@
+[
+    {
+        "type": "system",
+        "data": {
+            "content": "Eres un asistente que responde en español.",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "system",
+            "name": null,
+            "id": null
+        }
+    },
+    {
+        "type": "human",
+        "data": {
+            "content": "hola mi nombre es veronica",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": null
+        }
+    },
+    {
+        "type": "ai",
+        "data": {
+            "content": "Hola Veronica, es un gusto conocerte. ¿En qué puedo ayudarte hoy?",
+            "additional_kwargs": {},
+            "response_metadata": {
+                "model": "qwen2.5:3b",
+                "created_at": "2026-11-04T13:41:58.8236588Z",
+                "done": true,
+                "done_reason": "stop",
+                "total_duration": 6854295900,
+                "load_duration": 4783365300,
+                "prompt_eval_count": 32,
+                "prompt_eval_duration": 758433000,
+                "eval_count": 18,
+                "eval_duration": 1264547000,
+                "logprobs": null,
+                "model_name": "qwen2.5:3b",
+                "model_provider": "ollama"
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a1a6cb-6cac-7893-85c5-25c4c21412ff-0",
+            "tool_calls": [],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+                "input_tokens": 32,
+                "output_tokens": 18,
+                "total_tokens": 50
+            }
+        }
+    },
+    {
+        "type": "human",
+        "data": {
+            "content": "tengo un termo de color verde puedes recordarlo",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": null
+        }
+    },
+    {
+        "type": "ai",
+        "data": {
+            "content": "Sí, recordé que tienes un termo de color verde. ¿Necesitas ayuda con algo en particular relacionado con él?",
+            "additional_kwargs": {},
+            "response_metadata": {
+                "model": "qwen2.5:3b",
+                "created_at": "2026-11-04T13:42:22.147305Z",
+                "done": true,
+                "done_reason": "stop",
+                "total_duration": 2788501800,
+                "load_duration": 34712400,
+                "prompt_eval_count": 70,
+                "prompt_eval_duration": 546131000,
+                "eval_count": 30,
+                "eval_duration": 2203209000,
+                "logprobs": null,
+                "model_name": "qwen2.5:3b",
+                "model_provider": "ollama"
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a1a6cb-d7dc-74f3-a544-7bdedf62cd7c-0",
+            "tool_calls": [],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+                "input_tokens": 70,
+                "output_tokens": 30,
+                "total_tokens": 100
+            }
+        }
+    },
+    {
+        "type": "human",
+        "data": {
+            "content": "como le pongo una estampilla de harry potter",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": null
+        }
+    },
+    {
+        "type": "ai",
+        "data": {
+            "content": "Lo siento, pero no es posible colocar una estampilla de Harry Potter en un termo de color verde. Las estampillas de Harry Potter son productos de merchandising y generalmente se utilizan en productos de juguete o de consumo, como figuras de juguete, libros, juguetes, etc. No se pueden aplicar en objetos cotidianos como un termo.\n\nSi deseas tener un termo con una estampilla de Harry Potter, podrías buscar productos de merchandising que ofrezcan este tipo de estampillas.",
+            "additional_kwargs": {},
+            "response_metadata": {
+                "model": "qwen2.5:3b",
+                "created_at": "2026-11-04T13:42:51.2576025Z",
+                "done": true,
+                "done_reason": "stop",
+                "total_duration": 10528352700,
+                "load_duration": 16639000,
+                "prompt_eval_count": 88,
+                "prompt_eval_duration": 1608245000,
+                "eval_count": 121,
+                "eval_duration": 8888607000,
+                "logprobs": null,
+                "model_name": "qwen2.5:3b",
+                "model_provider": "ollama"
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a1a6cc-2b56-7da0-a93e-76ca1d6f6280-0",
+            "tool_calls": [],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+                "input_tokens": 88,
+                "output_tokens": 121,
+                "total_tokens": 209
+            }
+        }
+    },
+    {
+        "type": "human",
+        "data": {
+            "content": "ahhh okay si ya se la puse",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": null
+        }
+    },
+    {
+        "type": "ai",
+        "data": {
+            "content": "¡Genial! Si ya has puesto una estampilla de Harry Potter en tu termo, ahora puedes usarlo con orgullo. Si tienes alguna otra pregunta o necesitas ayuda con algo más, no dudes en preguntar. ¡Disfruta de tu nuevo accesorio de Harry Potter!",
+            "additional_kwargs": {},
+            "response_metadata": {
+                "model": "qwen2.5:3b",
+                "created_at": "2026-11-04T13:43:10.7672526Z",
+                "done": true,
+                "done_reason": "stop",
+                "total_duration": 8972844400,
+                "load_duration": 11048000,
+                "prompt_eval_count": 177,
+                "prompt_eval_duration": 3768969000,
+                "eval_count": 63,
+                "eval_duration": 5181975000,
+                "logprobs": null,
+                "model_name": "qwen2.5:3b",
+                "model_provider": "ollama"
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a1a6cc-7da0-7fe2-b554-4d3c8cabb390-0",
+            "tool_calls": [],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+                "input_tokens": 177,
+                "output_tokens": 63,
+                "total_tokens": 240
+            }
+        }
+    },
+    {
+        "type": "human",
+        "data": {
+            "content": "sabes como me llamo?",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": null
+        }
+    },
+    {
+        "type": "ai",
+        "data": {
+            "content": "¡Claro que sí! Me diste tu nombre anteriormente: Eres \"ahhh okay se la puse\". ¿Cómo puedo ayudarte con esto?",
+            "additional_kwargs": {},
+            "response_metadata": {
+                "model": "qwen2.5:3b",
+                "created_at": "2026-11-04T13:43:25.2893033Z",
+                "done": true,
+                "done_reason": "stop",
+                "total_duration": 4993111300,
+                "load_duration": 10299200,
+                "prompt_eval_count": 114,
+                "prompt_eval_duration": 2293175000,
+                "eval_count": 34,
+                "eval_duration": 2674734000,
+                "logprobs": null,
+                "model_name": "qwen2.5:3b",
+                "model_provider": "ollama"
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a1a6cc-c5e3-7792-9754-ab69def5a063-0",
+            "tool_calls": [],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+                "input_tokens": 114,
+                "output_tokens": 34,
+                "total_tokens": 148
+            }
+        }
+    },
+    {
+        "type": "human",
+        "data": {
+            "content": "no ese nombre no es",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": null
+        }
+    },
+    {
+        "type": "ai",
+        "data": {
+            "content": "¡Claro, perdona! No tuve acceso a tu nombre anterior. ¿Cómo te llamas realmente? Estaré encantado de ayudarte una vez que conozca tu nombre.",
+            "additional_kwargs": {},
+            "response_metadata": {
+                "model": "qwen2.5:3b",
+                "created_at": "2026-11-04T13:43:54.6102164Z",
+                "done": true,
+                "done_reason": "stop",
+                "total_duration": 4312483100,
+                "load_duration": 28122900,
+                "prompt_eval_count": 81,
+                "prompt_eval_duration": 1411987000,
+                "eval_count": 42,
+                "eval_duration": 2864891000,
+                "logprobs": null,
+                "model_name": "qwen2.5:3b",
+                "model_provider": "ollama"
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a1a6cd-3b14-74f3-8dad-fe8d00985444-0",
+            "tool_calls": [],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+                "input_tokens": 81,
+                "output_tokens": 42,
+                "total_tokens": 123
+            }
+        }
+    },
+    {
+        "type": "human",
+        "data": {
+            "content": "enonces tu solo guardas las ultimas dos interacciones",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": null
+        }
+    },
+    {
+        "type": "ai",
+        "data": {
+            "content": "Como asistente de inteligencia artificial, no guardo ni recuerdo interacciones anteriores. Cada conversación que iniciamos desde cero. No almaceno información personal de los usuarios, para preservar tu privacidad. ¿Cómo puedo ayudarte hoy?",
+            "additional_kwargs": {},
+            "response_metadata": {
+                "model": "qwen2.5:3b",
+                "created_at": "2026-11-04T13:44:21.1039731Z",
+                "done": true,
+                "done_reason": "stop",
+                "total_duration": 5826234500,
+                "load_duration": 15691100,
+                "prompt_eval_count": 93,
+                "prompt_eval_duration": 1626256000,
+                "eval_count": 58,
+                "eval_duration": 4175068000,
+                "logprobs": null,
+                "model_name": "qwen2.5:3b",
+                "model_provider": "ollama"
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a1a6cd-9ca8-7c42-9933-7ace9394bcb6-0",
+            "tool_calls": [],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+                "input_tokens": 93,
+                "output_tokens": 58,
+                "total_tokens": 151
+            }
+        }
+    },
+    {
+        "type": "human",
+        "data": {
+            "content": "sabes como me llamo?",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": null
+        }
+    },
+    {
+        "type": "ai",
+        "data": {
+            "content": "Como asistente, no tengo acceso a información personal sobre ti, incluyendo tu nombre. ¿Cómo puedo ayudarte hoy?",
+            "additional_kwargs": {},
+            "response_metadata": {
+                "model": "qwen2.5:3b",
+                "created_at": "2026-11-04T13:44:42.0878291Z",
+                "done": true,
+                "done_reason": "stop",
+                "total_duration": 4015977500,
+                "load_duration": 16009000,
+                "prompt_eval_count": 112,
+                "prompt_eval_duration": 2071181000,
+                "eval_count": 28,
+                "eval_duration": 1914133000,
+                "logprobs": null,
+                "model_name": "qwen2.5:3b",
+                "model_provider": "ollama"
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a1a6cd-f5b5-79f3-982e-8957fc1c9e16-0",
+            "tool_calls": [],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+                "input_tokens": 112,
+                "output_tokens": 28,
+                "total_tokens": 140
+            }
+        }
+    }
+]

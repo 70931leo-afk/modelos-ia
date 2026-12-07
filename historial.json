@@ -1,0 +1,271 @@
+[
+  {
+    "type": "system",
+    "data": {
+      "content": "Eres un asistente que responde en español.",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "system",
+      "name": null,
+      "id": null
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "hola mi nombre es veronica y hoy es dia de muertos",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": null
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "¡Hola Veronica! Es interesante que hoy sea Día de Muertos. ¿Te gustaría hablar sobre este día o si tienes alguna pregunta relacionada?",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "qwen2.5:3b",
+        "created_at": "2026-11-02T15:39:22.309294Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 8477310400,
+        "load_duration": 4694480500,
+        "prompt_eval_count": 39,
+        "prompt_eval_duration": 975127000,
+        "eval_count": 33,
+        "eval_duration": 2800121000,
+        "logprobs": null,
+        "model_name": "qwen2.5:3b",
+        "model_provider": "ollama"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "lc_run--01a19cea-27f2-7283-a585-d599ba0c497f-0",
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 39,
+        "output_tokens": 33,
+        "total_tokens": 72
+      }
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "si las flores de sempasuchil",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": null
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "¡Claro! El Sempasuchil es una flor importante en la cultura chilena, especialmente en el Día de Muertos. Aquí tienes algunos detalles sobre esta flor:\n\n1. **Origen**: El Sempasuchil es una especie de jazmín que se encuentra en Chile, específicamente en la región de Aysén, en el extremo sur del país.\n\n2. **Significado**: En el Día de Muertos, las flores de Sempasuchil son muy apreciadas. Se creía que estas flores traían buena suerte y protegían a los difuntos.\n\n3. **Uso**: Se utilizan para adornar las ofrendas y las calaveras de azúcar que se colocan en las mesas durante el Día de Muertos.\n\n4. **Aspecto**: Las flores de Sempasuchil son pequeñas y tienen un color blanco con manchas rojas. Su aroma es suave y delicado.\n\n5. **Cultura**: En Chile, el Día de Muertos es una celebración muy importante, donde las flores de Sempasuchil son parte fundamental de las tradiciones.\n\n¿Te gustaría saber más sobre el Día de Muertos o sobre la cultura chilena en general?",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "qwen2.5:3b",
+        "created_at": "2026-11-02T15:40:05.0014376Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 25455177700,
+        "load_duration": 16331000,
+        "prompt_eval_count": 90,
+        "prompt_eval_duration": 601327000,
+        "eval_count": 279,
+        "eval_duration": 24832395000,
+        "logprobs": null,
+        "model_name": "qwen2.5:3b",
+        "model_provider": "ollama"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "lc_run--01a19cea-8c98-7c10-bc11-cc682b19ea89-0",
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 90,
+        "output_tokens": 279,
+        "total_tokens": 369
+      }
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "hola sabes cual es mi nombre?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": null
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "¡Hola! Claro que sé tu nombre. Tú me dijiste que tu nombre es Veronica. ¿Cómo estás hoy? ¿Hay algo en particular en lo que pueda ayudarte?",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "qwen2.5:3b",
+        "created_at": "2026-11-02T15:41:32.6371814Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 3776206700,
+        "load_duration": 22016700,
+        "prompt_eval_count": 387,
+        "prompt_eval_duration": 586104000,
+        "eval_count": 41,
+        "eval_duration": 3153585000,
+        "logprobs": null,
+        "model_name": "qwen2.5:3b",
+        "model_provider": "ollama"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "lc_run--01a19cec-3798-7ab1-9574-3147ffc94641-0",
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 387,
+        "output_tokens": 41,
+        "total_tokens": 428
+      }
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "que dia es hoy?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": null
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "Lo siento, como asistente de inteligencia artificial, no tengo acceso a la fecha actual en tiempo real. Te recomiendo que consultes tu calendario o reloj para saber qué día es hoy.",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "qwen2.5:3b",
+        "created_at": "2026-11-02T15:41:49.8809601Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 4380476300,
+        "load_duration": 20809600,
+        "prompt_eval_count": 442,
+        "prompt_eval_duration": 550715000,
+        "eval_count": 45,
+        "eval_duration": 3799118000,
+        "logprobs": null,
+        "model_name": "qwen2.5:3b",
+        "model_provider": "ollama"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "lc_run--01a19cec-7899-7551-9e2e-0e3c38789a9e-0",
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 442,
+        "output_tokens": 45,
+        "total_tokens": 487
+      }
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "que se festeja el dia de hoy",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": null
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "Lo siento por la confusión, pero como asistente de inteligencia artificial, no tengo la capacidad de saber la fecha actual en tiempo real. Para saber qué se celebra hoy, te recomiendo que revises tu calendario o que consultes una fuente de información actualizada.",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "qwen2.5:3b",
+        "created_at": "2026-11-02T15:42:13.0441581Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 6146842900,
+        "load_duration": 14857500,
+        "prompt_eval_count": 505,
+        "prompt_eval_duration": 590054000,
+        "eval_count": 62,
+        "eval_duration": 5530844000,
+        "logprobs": null,
+        "model_name": "qwen2.5:3b",
+        "model_provider": "ollama"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "lc_run--01a19cec-cc2c-77a2-a0fb-66607975f66c-0",
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 505,
+        "output_tokens": 62,
+        "total_tokens": 567
+      }
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "hoy es 02 de noviembre dia de muertos",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": null
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "¡Correcto! Hoy, 02 de noviembre, es el Día de Muertos en muchos países, especialmente en México y otros países de habla hispana. Este día es muy importante en estas culturas y se celebra con gran esplendor y tradiciones.\n\nEl Día de Muertos es una festividad que honra a los difuntos y se celebra generalmente el día 02 de noviembre en México, aunque en otros países puede haber variaciones en la fecha. Se celebra con ofrendas, calaveras de azúcar, veladoras y flores de Sempasuchil.\n\n¿Te gustaría saber más sobre las tradiciones o los elementos específicos de este día de muertos?",
+      "additional_kwargs": {},
+      "response_metadata": {
+        "model": "qwen2.5:3b",
+        "created_at": "2026-11-02T15:42:50.257538Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 14887021300,
+        "load_duration": 17958900,
+        "prompt_eval_count": 589,
+        "prompt_eval_duration": 742719000,
+        "eval_count": 156,
+        "eval_duration": 14115122000,
+        "logprobs": null,
+        "model_name": "qwen2.5:3b",
+        "model_provider": "ollama"
+      },
+      "type": "ai",
+      "name": null,
+      "id": "lc_run--01a19ced-3b67-7553-9167-be842e718afd-0",
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 589,
+        "output_tokens": 156,
+        "total_tokens": 745
+      }
+    }
+  }
+]

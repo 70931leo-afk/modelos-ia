@@ -1,3 +1,7 @@
+from src.modelos.modelo_persistencia_ajuste import ModeloConPersistencia_ajuste
+from src.modelos.modelo_conpersistencia import ModeloConPersistencia
+from src.modelos.modelo_conmemoria import ModeloConMemoria
+from src.modelos.modelo_sinmemoria import ModeloSinMemoria
 from src.modelos.modelo_conectar import Prompt_Conexion
 from src.modelos.modelo_roles import Prompt_Roles
 from src.modelos.prompt_02 import Prompt_02
@@ -34,6 +38,10 @@ class Menu_Principal():
         print("6. Prompt 02_template")
         print("7. Prompt 03_modelos_roles")
         print("8. Prompt conexion")
+        print("9. Modelo Sin Memoria")
+        print("10. Modelo Con Memoria")
+        print("11. Modelo Con Persistencia")
+        print("12. Modelo Con Persistencia Ajuste")
         print("0. Salir")
 
     def ejecutar_opcion(self):
@@ -89,11 +97,26 @@ class Menu_Principal():
                     respuesta = prompt_roles.generar_respuesta()
                     print(f"Respuesta del prompt roles: ")
                     self.console.print(Markdown(respuesta))
+
                 elif self.opcion == "8":    
                     prompt_conexion = Prompt_Conexion()
                     respuesta = prompt_conexion.generar_respuesta()
                     print(f"Respuesta del prompt conexion: ")
                     self.console.print(Markdown(respuesta))
+
+                elif self.opcion == "9":
+                    modelo_con_memoria = ModeloConMemoria()
+                    respuesta = modelo_con_memoria.generar_respuesta()
+
+                elif self.opcion == "10":
+                    modelo_con_memoria = ModeloConMemoria()
+                    respuesta = modelo_con_memoria.generar_respuesta()
+
+                elif self.opcion == "11":
+                    ModeloConPersistencia().generar_respuesta()
+
+                elif self.opcion == "12":
+                    ModeloConPersistencia_ajuste().generar_respuesta()
 
                 elif self.opcion == "0":
                     print("Saliendo del menú principal...")
