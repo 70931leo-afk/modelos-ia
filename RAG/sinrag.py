@@ -25,7 +25,7 @@ class SinRag:
         Pregunta al modelo sin conocimiento del documento.
 
         """
-        pregunta = "QCuales son las amenazas mas comunes a la ciberseguridad?"
+        pregunta = "Cuales son las amenazas mas comunes a la ciberseguridad?"
         print(f"Pregunta: {pregunta}")
         respuesta = self.chat_model.invoke(pregunta)
         print("\n Respuesta del modelo sin conocimiento del documento: \n")
