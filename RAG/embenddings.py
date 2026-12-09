@@ -42,7 +42,7 @@ class ComparadorEmbeddings():
         "El servidor de GPU se reserva con 48 horas de anticipación.",
         "La receta lleva harina, huevo y azúcar.",
     ]
-        pregunta = "¿Qué pasa si devuelvo la laptop tarde?"
+        pregunta = "¿Cuales son las amenazas mas comunes de siberseguidad?"
 
         vectores = self.embeddings.embed_documents(frases)
         vector_pregunta = self.embeddings.embed_query(pregunta)

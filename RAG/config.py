@@ -7,7 +7,7 @@ from pathlib import Path
 CARPETA = Path(__file__).parent
 
 # Documento que se va a consultar
-RUTA_PDF = CARPETA / "reglamento_laboratorio.pdf"
+RUTA_PDF = CARPETA / "ciberseguridad.pdf"
 
 # Índice vectorial guardado en disco (se crea en el paso 4)
 ARCHIVO_INDICE = CARPETA / "indice.json"

@@ -22,7 +22,9 @@ class MenuRag(object):
     def handle_choice(self, choice):
         if choice == "1":
             sin_rag = SinRag()
-            sin_rag.generar_respuesta()
+            pregunta = " "
+            respuesta = sin_rag.preguntar(pregunta)
+            print(respuesta)
         elif choice == "2":
             cargar_doc = CargarDocumento()
             cargar_doc.mostrar_documentos()
